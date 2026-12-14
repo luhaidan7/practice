@@ -27,3 +27,22 @@ print(f"the result (3): {result}")
 
 result = course.replace("Fullstack", "MasterClass")
 print(f"the result (3): {result}")
+
+
+print("===== boolean =====")
+# function > type() input() bool() int()
+y = input("Give your value for y:")
+print("y:", y)
+result = y.isnumeric()
+print(f"the input value is numeric: {result}")
+
+
+# TRUTHY vs FALSE value
+# TRUTHY > True 100 - 100 "MIT"
+# FALSE > False 0 "" None
+
+test_falsy = "" or False or None or 0 or 100
+print("test_falsy:", bool(test_falsy))
+
+test_truthy = "MIT"
+print("the_truthy:", bool(test_falsy))
