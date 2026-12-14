@@ -1,2 +1,1 @@
-a = "aka yahshimisiz"
-print(a)
+print("Hello world")
