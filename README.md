@@ -14,3 +14,16 @@ git add .
 git commit -m "feat: Initial Setup"
 
 git remote origin
+git push origin master
+git pull origin master
+
+## Python Foundation:
+
+- Primitive Variable
+- Function
+- Object
+- Class
+- Class deep dive
+- Operation & Conditions
+- Loops
+  ...
