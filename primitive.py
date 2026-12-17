@@ -39,7 +39,7 @@ print(f"the input value is numeric: {result}")
 
 # TRUTHY vs FALSE value
 # TRUTHY > True 100 - 100 "MIT"
-# FALSE > False 0 "" None
+# FALS > False 0 "" None
 
 test_falsy = "" or False or None or 0 or 100
 print("test_falsy:", bool(test_falsy))

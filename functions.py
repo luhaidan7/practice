@@ -1,0 +1,29 @@
+''' FUNCTIONS
+(1) DEFINE VS CALL
+(2) Parametr vs Argument
+(3) Keyword & default arguments
+(4) Scope
+'''
+
+print("====== DEFINE VS CALL ======")
+# built in fucntion > print() type()
+# Functions - reusable block of code!
+# Instead of block {} in Java, Python uses indentation
+
+
+# DEFINE
+def greet(a):
+    print(f"How do you do, {a}")
+
+
+def greeting(b):
+    print("greeting is executed")
+    return f"Hi {b}"
+
+
+# CALL
+result1 = greet("Martin")
+print("result1:", result1)
+
+result2 = greeting("Justin")
+print("result2:", result2)
